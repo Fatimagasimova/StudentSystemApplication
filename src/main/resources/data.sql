@@ -1,0 +1,16 @@
+INSERT INTO student (name, email, grade, pin, status) VALUES
+                                                          ('Ali Aliyev', 'ali.aliyev@mail.com', 85.5, '7A12345', 'ACTIVE'),
+                                                          ('Leyla Mammadova', 'leyla.m@code.az', 92.0, '6B23456', 'ACTIVE'),
+                                                          ('Anar Hasanov', 'anar.h@gmail.com', 78.3, '5C34567', 'ACTIVE'),
+                                                          ('Aysel Rzayeva', 'aysel.rz@mail.ru', 95.5, '4D45678', 'ACTIVE'),
+                                                          ('Murad Ismayilov', 'murad.i@yahoo.com', 64.0, '3E56789', 'ACTIVE'),
+                                                          ('Gunel Abbasova', 'g.abbasova@outlook.com', 88.2, '2F67890', 'ACTIVE'),
+                                                          ('Rashad Quliyev', 'rashad.q@turan.az', 72.1, '1G78901', 'ACTIVE'),
+                                                          ('Fidan Karimova', 'fidan.k@edu.az', 99.0, '0H89012', 'ACTIVE'),
+                                                          ('Emin Ahmadov', 'emin.a@icloud.com', 55.4, '9I90123', 'ACTIVE'),
+                                                          ('Nigar Aliyeva', 'nigar.a@mail.com', 81.7, '8J01234', 'ACTIVE'),
+                                                          ('Vugar Huseynov', 'vugar.h@itstep.az', 69.9, '7K11223', 'ACTIVE'),
+                                                          ('Zahra Jafarova', 'zahra.j@list.ru', 90.3, '6L33445', 'ACTIVE'),
+                                                          ('Tural Nabiyev', 'tural.n@proton.me', 77.8, '5M55667', 'ACTIVE'),
+                                                          ('Laman Valiyeva', 'laman.v@bk.ru', 83.2, '4N77889', 'ACTIVE'),
+                                                          ('Kamran Sariyev', 'kamran.s@techno.az', 94.1, '3O99001', 'ACTIVE');
